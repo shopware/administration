@@ -1,0 +1,1 @@
+.sw-customer-detail-addresses .mt-card__toolbar{display:grid;grid-template-columns:1fr auto}.sw-customer-detail-addresses__default-address{cursor:pointer}.sw-customer-detail-addresses__default-address:has(:disabled){cursor:not-allowed}

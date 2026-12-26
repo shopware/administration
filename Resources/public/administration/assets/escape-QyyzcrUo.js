@@ -1,0 +1,1 @@
+import{W as p,X as r}from"./administration-XU5mcJp7.js";var t={"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"},c=p(t),a=/[&<>"']/g,o=RegExp(a.source);function m(e){return e=r(e),e&&o.test(e)?e.replace(a,c):e}export{m as e};
